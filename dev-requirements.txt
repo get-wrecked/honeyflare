@@ -14,7 +14,7 @@ charset-normalizer==3.5.2
     # via
     #   -r requirements.txt
     #   requests
-coverage==7.17.2
+coverage[toml]==7.17.2
     # via pytest-cov
 cryptography==50.0.2
     # via
@@ -65,7 +65,7 @@ mccabe==0.7.0
     # via pylint
 mypy-extensions==1.2.0
     # via isort
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via
     #   -r requirements.txt
     #   google-api-core
@@ -73,7 +73,7 @@ opentelemetry-api==1.45.2
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-http-transport==0.66b2
+opentelemetry-exporter-http-transport[requests]==0.66b2
     # via
     #   -r requirements.txt
     #   opentelemetry-exporter-otlp-proto-http
@@ -92,12 +92,12 @@ opentelemetry-proto==1.45.2
     #   -r requirements.txt
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.45.3
     # via
     #   -r requirements.txt
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions==0.66b3
     # via
     #   -r requirements.txt
     #   opentelemetry-sdk
@@ -166,5 +166,5 @@ urllib3==2.8.0
     # via
     #   -r requirements.txt
     #   requests
-watchdog==7.1.0
+watchdog[watchmedo]==7.1.0
     # via -r dev-requirements.in

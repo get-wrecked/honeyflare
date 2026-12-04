@@ -33,7 +33,7 @@ googleapis-common-protos==1.76.0
     #   opentelemetry-exporter-otlp-proto-http
 idna==3.20
     # via requests
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via
     #   -r requirements.in
     #   google-api-core
@@ -41,7 +41,7 @@ opentelemetry-api==1.45.2
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-http-transport==0.66b2
+opentelemetry-exporter-http-transport[requests]==0.66b2
     # via opentelemetry-exporter-otlp-proto-http
 opentelemetry-exporter-otlp-common==0.66b2
     # via opentelemetry-exporter-otlp-proto-http
@@ -53,12 +53,12 @@ opentelemetry-proto==1.45.2
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.45.3
     # via
     #   -r requirements.in
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions==0.66b3
     # via opentelemetry-sdk
 orjson==3.13.0
     # via -r requirements.in
