@@ -16,7 +16,7 @@ charset-normalizer==3.5.2
     #   requests
 coverage==7.17.2
     # via pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements.txt
     #   google-auth
